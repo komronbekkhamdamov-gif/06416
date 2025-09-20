@@ -1,0 +1,46 @@
+.title{
+    background-color: blue;
+    text-align: center;
+    color: white;
+    width: 400px;
+    margin: 31px  auto;
+    border-radius: 20px;
+    font-size: 48px;
+    padding: 26px 25px                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ;
+
+}
+body{
+    background-color: green
+}
+
+.svetafor{
+
+    background-color: black;
+    margin: auto;
+    width: 451px; 
+    height: 777px;
+    border-radius: 20px;
+}
+
+.s_red, .s_yellow, .s_green{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid rgb(98, 233, 98);
+margin: auto;
+padding-top: 20px;
+}
+.s_red{
+    background-color: red;
+    margin-bottom: 20px;
+}
+.s_yellow{
+  
+
+    background-color: yellow;
+
+
+}
+.s_green{
+    background-color: green;
+}
